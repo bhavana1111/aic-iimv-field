@@ -84,7 +84,8 @@ All checks run with `scripts/qa.mjs` (Playwright, Chromium), first against `npm 
 - **Console:** zero errors, page errors or failed requests at every width.
 - **Links:** every `#anchor` resolves to an existing id. Every external link has `target="_blank" rel="noopener noreferrer"`. `curl` returns 200 for all external URLs except Facebook, which returns 400 to non-browser clients. That URL is copied exactly from the iimvfield.com footer.
 - **Structure:** exactly one `h1`, landmarks (`header`, `nav`, `main`, `section[aria-labelledby]`, `footer`), a skip link and visible focus styles.
-- **Lighthouse 12.2 (local preview):** Mobile: Performance 99, Accessibility 100, Best Practices 100, SEO 100. Desktop: 100 / 100 / 100 / 100.
+- **Lighthouse 12.2, production:** Mobile: Performance 100, Accessibility 100, Best Practices 100, SEO 100. Desktop: 100 / 100 / 100 / 100. (Local preview: mobile 99 / 100 / 100 / 100.)
+- **Production:** `curl -I` on the live URL returns 200 without signing in. All 114 Playwright checks pass against the live site.
 - **Fact audit:** every string in `site.ts` maps to a row in `research/facts.md`. IIMV FIELD facts appear only with an explicit IIMV FIELD label.
 
 ## Structure
