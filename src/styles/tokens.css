@@ -1,0 +1,50 @@
+/*
+ * Palette derived from the IIMV FIELD theme palette on iimvfield.com
+ * (--theme-palette-color-1..8: #e1000a, #da3d01, #f39110, #231a1c ...).
+ * Accent darkened from #da3d01 to #b83200 so text and white-on-accent pass WCAG AA
+ * (#b83200 on #FAF8F4 ≈ 5.6:1; #FFFFFF on #b83200 ≈ 6.0:1). #f39110 is only used on the dark ink background (≈ 7.3:1).
+ */
+:root {
+  --ink: #231a1c;          /* deep primary: brand near-black (warm) */
+  --ink-2: #3a2f31;
+  --ink-soft: #5c5254;     /* secondary text, 7.0:1 on paper */
+  --paper: #faf8f4;        /* warm off-white */
+  --paper-2: #f2eee6;
+  --surface: #ffffff;
+  --line: #e2dcd2;
+  --line-strong: #cfc6b8;
+  --accent: #b83200;       /* AA-safe brand red-orange */
+  --accent-brand: #da3d01; /* original brand red-orange, decorative use only */
+  --amber: #f39110;        /* brand orange, on dark backgrounds only */
+  --on-ink: #faf8f4;
+  --on-ink-soft: #c9bfb9;
+
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* fluid type scale */
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --step-1: clamp(1.15rem, 1.05rem + 0.45vw, 1.35rem);
+  --step-2: clamp(1.4rem, 1.2rem + 0.9vw, 1.85rem);
+  --step-3: clamp(1.9rem, 1.5rem + 1.9vw, 3rem);
+  --step-4: clamp(2.5rem, 1.7rem + 3.6vw, 4.5rem);
+
+  /* 8px spacing scale */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4rem;
+  --s-7: 6rem;
+
+  --radius-s: 6px;
+  --radius: 12px;
+  --radius-l: 20px;
+  --container: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --header-h: 68px;
+  --shadow: 0 1px 2px rgb(35 26 28 / 0.06), 0 8px 24px -12px rgb(35 26 28 / 0.18);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
